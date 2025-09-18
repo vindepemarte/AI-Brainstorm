@@ -1,0 +1,51 @@
+.env
+.env.local
+.env.*.local
+
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+venv/
+env/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs
+*.log
+logs/
+
+# Build outputs
+build/
+dist/
+.next/
+out/
+
+# Testing
+.coverage
+.pytest_cache/
+coverage/
+
+# Temporary files
+*.tmp
+*.temp
+
+# Runtime
+*.pid
